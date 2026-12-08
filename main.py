@@ -7,7 +7,7 @@ to <MAKEFUN_OUTPUT_DIR>/entry.txt (default /output), UTF-8, no trailing newline.
 
 import os
 
-REVIEW = "He waters me like he's apologizing to a ghost, then forgets I exist until my leaves file a formal complaint."
+REVIEW = "He waters me like he's apologizing to a ghost, then forgets I exist for a month — my leaves have filed a formal complaint."
 
 
 def main() -> None:
